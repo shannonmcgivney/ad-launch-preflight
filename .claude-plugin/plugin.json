@@ -1,0 +1,7 @@
+{
+  "name": "ad-launch-preflight",
+  "version": "1.0.0",
+  "description": "Five checks before you spend on any paid ad campaign (Reddit, Meta, LinkedIn, Google, TikTok): one objective with a target number, tested Pixel + Conversions API that waits for cookie consent, enough different ads to learn from, an audience that fits, and a written watch-list with pause and scale rules. Ends in a one-page launch brief marked GO or FIX FIRST.",
+  "author": { "name": "McGivney Media", "email": "shannon@mcgivneymedia.com" },
+  "keywords": ["ads", "paid-ads", "reddit-ads", "meta-ads", "conversions-api", "pixel", "consent", "marketing", "launch"]
+}
