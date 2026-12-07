@@ -4,6 +4,8 @@ Say **"I'm about to run ads"** and Claude walks you through five checks before y
 
 **[⬇️ Download ad-launch-preflight.zip](https://github.com/shannonmcgivney/ad-launch-preflight/releases/latest/download/ad-launch-preflight.zip)**
 
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
+
 Most wasted ad money goes out in the first week, on campaigns that launched with a fuzzy goal, broken tracking or a single ad. None of that can be fixed afterwards, because the data you'd need was never collected. This skill does that work up front.
 
 ## The five gates
